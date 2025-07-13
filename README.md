@@ -1,2 +1,3 @@
-# Frisk
-idk some discord bot 
+# Bugsy Wugsy
+
+idk some discord bot

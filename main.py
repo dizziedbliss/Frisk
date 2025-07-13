@@ -105,7 +105,7 @@ def github_webhook():
         asyncio.run_coroutine_threadsafe(send_to_discord(embed), bot.loop)
 
     # Handle Starred Event
-    if "starred" in data:
+    if "action" in data:
         starred_by = data["starred"]["user"]["login"]
         repo_name = data["repository"]["full_name"]
 
